@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>技术支持 - 波台</title>
+  <meta name="description" content="波台技术支持。说明本机导入、录音、剪辑、导出和权限，并提供联系邮箱。">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #121415;
+      --panel: #1e2126;
+      --text: rgba(255, 255, 255, 0.92);
+      --muted: rgba(255, 255, 255, 0.62);
+      --accent: #c4a3ff;
+      --line: rgba(255, 255, 255, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.75;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 22px 72px;
+    }
+    nav {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 28px;
+      font-size: 14px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 {
+      margin: 8px 0 6px;
+      font-size: 34px;
+      font-weight: 650;
+      letter-spacing: 0.01em;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      font-weight: 650;
+      color: var(--accent);
+    }
+    .kicker, .meta { margin: 0; color: var(--muted); font-size: 14px; }
+    .en {
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    section {
+      margin-top: 16px;
+      padding: 18px 18px 8px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+    p { margin: 0 0 12px; }
+    .mail {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 18px;
+      font-weight: 650;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="../index.html">首页</a>
+      <a href="privacy.html">隐私政策</a>
+    </nav>
+    <p class="kicker">波台 · 版本 1.0</p>
+    <h1>技术支持</h1>
+    <p class="meta">更新日期：2026年12月16日</p>
+    <p class="en">Botai edits audio on your device. Files are not uploaded to a developer server. Email us if a feature does not behave as described.</p>
+
+    <section>
+      <h2>这是什么</h2>
+      <p>波台是安装在你这台设备上的本地音频工作台。剪辑、转码、降噪、拼接和导出都在这台设备上完成，不上传声音。没有账号、云端存储、会员、订阅或广告。</p>
+      <p>能导入常见音频，也能从相册视频抽出音轨。真正写出的格式是 AAC（含 M4A）、WAV、AIFF、CAF、ALAC，以及铃声用的 M4R。MP3 与 FLAC 可以导入、播放和剪辑，成片请从上面列出的格式里选择。</p>
+    </section>
+
+    <section>
+      <h2>怎么用</h2>
+      <p>首次打开先阅读并同意《用户协议》和《隐私政策》。还没有自己的声音时，首页会放好一段可以播放的样本。常用工具下面，「导入」收进声音，「开始剪辑」新开一条空白工程。底部「工具」是全部工具，收着六类处理。设置里可以再次打开协议，也可以撤回同意。</p>
+      <p>首页：卡片跟着当前选中的那一条。上面可以在素材、草稿、作品之间换，左右箭头换同一类里的下一条。素材和成片点「进入」会打开资料里对应的那一页。草稿点「进入」打开剪辑页。卡片下面的「做铃声」「剪短」「接上」会直接进入对应功能。</p>
+      <p>资料分成素材、草稿、成片。素材、草稿和成片都能改名。草稿和成片右上角「管理」可以勾选后一起删除。从首页「开始剪辑」进入剪辑页，右上角是「存草稿」。从草稿点「打开」进入同一页，右上角是「完成」。点「完成」会回到草稿页，并提示可以点「成片」混成作品。成片可以播放、分享、改名或删除。</p>
+      <p>素材：文件、相册视频、录音和音乐库可以把声音收进来。右上角的样本开关打开后，七段本机样本会放进素材，关掉会从素材里拿掉。音乐库里受保护的曲目读不到文件，会直接说明。</p>
+      <p>成片：全部工具处理完的文件和草稿做成的成片都在这里，旁边标着文件处理、人声分离、一键处理、变速变调、拼合、高级导出或剪辑。可以播放、分享或删除。</p>
+    </section>
+
+    <section>
+      <h2>功能边界</h2>
+      <p>人声与伴奏分离调用系统的人声处理组件，在本机完成。伴奏是原声减去人声。效果随系统版本和素材变化，不能保证人声与伴奏完全分开。</p>
+      <p>从视频提取的是音轨，不保留画面。单次处理的素材长于 40 分钟时，需要先裁短。</p>
+      <p>超过 90 秒的试听先播放处理后的前 60 秒。你确认导出后，写出的是所选定范围的完整文件。</p>
+      <p>铃声导出生成 M4R，再由你在系统分享面板中安装。波台不能直接改写系统铃声。超过 40 秒时，应用会提示系统设置里的经典铃声可能会拒绝。</p>
+    </section>
+
+    <section>
+      <h2>权限</h2>
+      <p>麦克风：只在你进入录音并开始录制时申请和使用。监听把输入送到这台设备的扬声器或耳机，声音不向外发送。</p>
+      <p>媒体资料库：只在你选择从音乐库导入时申请。系统标记为受保护、拒绝导出的曲目不会被复制。</p>
+      <p>照片：从相册取视频时打开系统照片选择器，只复制你点中的那一条并抽出音轨。启动时不会索取照片权限。你可以取消选择，文件和录音仍可使用。</p>
+      <p>关闭麦克风或媒体资料库权限后，对应功能停止，其余本机功能仍可使用。可在系统设置中随时关闭这些权限。</p>
+    </section>
+
+    <section>
+      <h2>文件放在哪里</h2>
+      <p>设置可以改外观、录音的采样率和声道、监听、录音时是否保持亮屏、默认导出。存储页能看到素材、草稿、成片的数量和占用，也能清理处理留下的临时文件。清理临时文件不删除素材、草稿和成片。</p>
+      <p>卸载应用会删除文稿目录中的内容，且不能从我们这里恢复，因为我们没有副本。</p>
+      <p>数据处理方式见同站<a href="privacy.html">隐私政策</a>。本应用不接入第三方统计、广告或云存储。</p>
+    </section>
+
+    <section>
+      <h2>联系</h2>
+      <p>导入失败、导出失败、权限或隐私相关的问题，请发邮件说明机型、系统版本、应用版本，以及你做了什么、屏幕上出现了什么。</p>
+      <p><a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a></p>
+      <p>退款和上架信息请通过你下载本应用的 App Store 产品页联系。本页不收集音频、相册或账号信息。</p>
+    </section>
+  </main>
+</body>
+</html>

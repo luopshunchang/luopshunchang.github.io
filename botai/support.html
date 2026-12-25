@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>技术支持 - 波台</title>
-  <meta name="description" content="波台技术支持。说明本机导入、录音、剪辑、导出和权限，并提供联系邮箱。">
+  <title>技术支持 - 音视频转换-mp3转换助手</title>
+  <meta name="description" content="音视频转换-mp3转换助手（波台）技术支持与常见问题解答。">
   <style>
     :root {
       color-scheme: dark;
@@ -20,111 +20,175 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans CJK TC", "Inter", sans-serif;
       line-height: 1.75;
     }
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 22px 72px;
-    }
-    nav {
-      display: flex;
-      gap: 18px;
-      margin-bottom: 28px;
-      font-size: 14px;
+    main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+    nav { display: flex; gap: 18px; font-size: 14px; }
+    .lang-wrap { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+    select.lang-select {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      cursor: pointer;
     }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    h1 {
-      margin: 8px 0 6px;
-      font-size: 34px;
-      font-weight: 650;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      margin: 0 0 10px;
-      font-size: 18px;
-      font-weight: 650;
-      color: var(--accent);
-    }
+    h1 { margin: 8px 0 6px; font-size: 32px; font-weight: 650; letter-spacing: 0.01em; }
+    h2 { margin: 0 0 10px; font-size: 18px; font-weight: 650; color: var(--accent); }
     .kicker, .meta { margin: 0; color: var(--muted); font-size: 14px; }
-    .en {
-      margin: 18px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-    section {
-      margin-top: 16px;
-      padding: 18px 18px 8px;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-    }
+    section { margin-top: 16px; padding: 18px 20px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
     p { margin: 0 0 12px; }
-    .mail {
-      display: inline-block;
-      margin-top: 4px;
-      font-size: 18px;
-      font-weight: 650;
-    }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .mail { display: inline-block; margin-top: 4px; font-size: 17px; font-weight: 650; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
   </style>
 </head>
 <body>
   <main>
-    <nav>
-      <a href="../index.html">首页</a>
-      <a href="privacy.html">隐私政策</a>
-    </nav>
-    <p class="kicker">波台 · 版本 1.0</p>
-    <h1>技术支持</h1>
-    <p class="meta">更新日期：2026年12月16日</p>
-    <p class="en">Botai edits audio on your device. Files are not uploaded to a developer server. Email us if a feature does not behave as described.</p>
+    <div class="topbar">
+      <nav>
+        <a href="../index.html" data-nav data-zh-hans="首页" data-zh-hant="首頁" data-en-us="Home">首页</a>
+        <a href="privacy.html" data-nav data-zh-hans="隐私政策" data-zh-hant="隱私權政策" data-en-us="Privacy Policy">隐私政策</a>
+      </nav>
+      <div class="lang-wrap">
+        <label for="lang-select">🌐</label>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="en-US">English</option>
+        </select>
+      </div>
+    </div>
 
-    <section>
-      <h2>这是什么</h2>
-      <p>波台是安装在你这台设备上的本地音频工作台。剪辑、转码、降噪、拼接和导出都在这台设备上完成，不上传声音。没有账号、云端存储、会员、订阅或广告。</p>
-      <p>能导入常见音频，也能从相册视频抽出音轨。真正写出的格式是 AAC（含 M4A）、WAV、AIFF、CAF、ALAC，以及铃声用的 M4R。MP3 与 FLAC 可以导入、播放和剪辑，成片请从上面列出的格式里选择。</p>
-    </section>
+    <div data-lang="zh-Hans" class="active">
+      <p class="kicker">音视频转换-mp3转换助手（波台） · v2.0</p>
+      <h1>技术支持</h1>
+      <p class="meta">常见问题、格式支持说明与联系方式</p>
 
-    <section>
-      <h2>怎么用</h2>
-      <p>首次打开先阅读并同意《用户协议》和《隐私政策》。还没有自己的声音时，首页会放好一段可以播放的样本。常用工具下面，「导入」收进声音，「开始剪辑」新开一条空白工程。底部「工具」是全部工具，收着六类处理。设置里可以再次打开协议，也可以撤回同意。</p>
-      <p>首页：卡片跟着当前选中的那一条。上面可以在素材、草稿、作品之间换，左右箭头换同一类里的下一条。素材和成片点「进入」会打开资料里对应的那一页。草稿点「进入」打开剪辑页。卡片下面的「做铃声」「剪短」「接上」会直接进入对应功能。</p>
-      <p>资料分成素材、草稿、成片。素材、草稿和成片都能改名。草稿和成片右上角「管理」可以勾选后一起删除。从首页「开始剪辑」进入剪辑页，右上角是「存草稿」。从草稿点「打开」进入同一页，右上角是「完成」。点「完成」会回到草稿页，并提示可以点「成片」混成作品。成片可以播放、分享、改名或删除。</p>
-      <p>素材：文件、相册视频、录音和音乐库可以把声音收进来。右上角的样本开关打开后，七段本机样本会放进素材，关掉会从素材里拿掉。音乐库里受保护的曲目读不到文件，会直接说明。</p>
-      <p>成片：全部工具处理完的文件和草稿做成的成片都在这里，旁边标着文件处理、人声分离、一键处理、变速变调、拼合、高级导出或剪辑。可以播放、分享或删除。</p>
-    </section>
+      <section>
+        <h2>支持哪些音视频格式？</h2>
+        <p><strong>音频全格式互转（13 种）</strong>：MP3、WAV、M4A、AAC、FLAC、OGG、OPUS、WMA、AIFF、ALAC、CAF、AMR、M4R。</p>
+        <p><strong>视频提取音频与视频互转（10 种）</strong>：MP4、MOV、MKV、AVI、WebM、FLV、WMV、3GP、M4V、TS。</p>
+      </section>
 
-    <section>
-      <h2>功能边界</h2>
-      <p>人声与伴奏分离调用系统的人声处理组件，在本机完成。伴奏是原声减去人声。效果随系统版本和素材变化，不能保证人声与伴奏完全分开。</p>
-      <p>从视频提取的是音轨，不保留画面。单次处理的素材长于 40 分钟时，需要先裁短。</p>
-      <p>超过 90 秒的试听先播放处理后的前 60 秒。你确认导出后，写出的是所选定范围的完整文件。</p>
-      <p>铃声导出生成 M4R，再由你在系统分享面板中安装。波台不能直接改写系统铃声。超过 40 秒时，应用会提示系统设置里的经典铃声可能会拒绝。</p>
-    </section>
+      <section>
+        <h2>导出后的文件保存在哪里？如何设置铃声？</h2>
+        <p>转换或剪辑完成后，结果会自动保存在应用内的“资料 → 成片”中。点击分享按钮即可通过系统分享面板保存到“文件”App、相册或发送到其他应用。导出 M4R 铃声后，可通过系统分享面板或“库乐队”完成铃声设置。</p>
+      </section>
 
-    <section>
-      <h2>权限</h2>
-      <p>麦克风：只在你进入录音并开始录制时申请和使用。监听把输入送到这台设备的扬声器或耳机，声音不向外发送。</p>
-      <p>媒体资料库：只在你选择从音乐库导入时申请。系统标记为受保护、拒绝导出的曲目不会被复制。</p>
-      <p>照片：从相册取视频时打开系统照片选择器，只复制你点中的那一条并抽出音轨。启动时不会索取照片权限。你可以取消选择，文件和录音仍可使用。</p>
-      <p>关闭麦克风或媒体资料库权限后，对应功能停止，其余本机功能仍可使用。可在系统设置中随时关闭这些权限。</p>
-    </section>
+      <section>
+        <h2>文件会上传到服务器吗？</h2>
+        <p>不会。所有格式转换、视频抽音与多轨剪辑均在您的 iPhone / iPad 本机离线完成，无需联网也不占用云端空间。详情请见 <a href="privacy.html">隐私政策</a>。</p>
+      </section>
 
-    <section>
-      <h2>文件放在哪里</h2>
-      <p>设置可以改外观、录音的采样率和声道、监听、录音时是否保持亮屏、默认导出。存储页能看到素材、草稿、成片的数量和占用，也能清理处理留下的临时文件。清理临时文件不删除素材、草稿和成片。</p>
-      <p>卸载应用会删除文稿目录中的内容，且不能从我们这里恢复，因为我们没有副本。</p>
-      <p>数据处理方式见同站<a href="privacy.html">隐私政策</a>。本应用不接入第三方统计、广告或云存储。</p>
-    </section>
+      <section>
+        <h2>开源组件声明（LGPL 3.0）</h2>
+        <p>本应用在本地音视频编解码中使用了遵循 GNU LGPL 3.0 协议动态链接的 FFmpeg 组件（不含 GPL/x264 编码器）。您可在应用内“设置 → 开源许可”查看完整许可证文本，或通过下方邮箱索取对应版本的构建说明与源码链接。</p>
+      </section>
 
-    <section>
-      <h2>联系</h2>
-      <p>导入失败、导出失败、权限或隐私相关的问题，请发邮件说明机型、系统版本、应用版本，以及你做了什么、屏幕上出现了什么。</p>
-      <p><a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a></p>
-      <p>退款和上架信息请通过你下载本应用的 App Store 产品页联系。本页不收集音频、相册或账号信息。</p>
-    </section>
+      <section>
+        <h2>联系开发者</h2>
+        <p>如遇格式兼容、转换失败或功能建议，请发送邮件并附上设备型号、iOS/iPadOS 版本与简要说明：</p>
+        <a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>
+      </section>
+    </div>
+
+    <div data-lang="zh-Hant">
+      <p class="kicker">影音轉換-MP3轉換助手（波台） · v2.0</p>
+      <h1>技術支援</h1>
+      <p class="meta">常見問題、格式支援說明與聯絡方式</p>
+
+      <section>
+        <h2>支援哪些影音格式？</h2>
+        <p><strong>音訊全格式互轉（13 種）</strong>：MP3、WAV、M4A、AAC、FLAC、OGG、OPUS、WMA、AIFF、ALAC、CAF、AMR、M4R。</p>
+        <p><strong>影片提取音訊與影片互轉（10 種）</strong>：MP4、MOV、MKV、AVI、WebM、FLV、WMV、3GP、M4V、TS。</p>
+      </section>
+
+      <section>
+        <h2>匯出後的檔案保存在哪裡？如何設定鈴聲？</h2>
+        <p>轉換或剪輯完成後，成品會自動儲存在「資料 → 成品」中。點擊分享即可透過系統分享面板儲存至「檔案」App 或傳送給其他應用。匯出 M4R 鈴聲後，可透過系統分享面板或 GarageBand 完成設定。</p>
+      </section>
+
+      <section>
+        <h2>檔案會上傳到伺服器嗎？</h2>
+        <p>不會。所有轉碼、抽音與剪輯皆於您的 iPhone / iPad 本機離線完成。詳情請參閱 <a href="privacy.html">隱私權政策</a>。</p>
+      </section>
+
+      <section>
+        <h2>開源元件聲明（LGPL 3.0）</h2>
+        <p>本應用於本機影音編解碼採用遵循 GNU LGPL 3.0 授權動態連結之 FFmpeg 元件（不含 GPL/x264 編碼器）。您可於應用內「設定 → 開源授權」查閱完整條文，或來信索取對應版本建置資訊。</p>
+      </section>
+
+      <section>
+        <h2>聯絡開發者</h2>
+        <p>若遇格式相容問題或功能建議，請來信並附上裝置型號與系統版本：</p>
+        <a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>
+      </section>
+    </div>
+
+    <div data-lang="en-US">
+      <p class="kicker">Audio &amp; Video Converter - MP3 (Botai) · v2.0</p>
+      <h1>Support</h1>
+      <p class="meta">FAQ, Supported Formats &amp; Contact</p>
+
+      <section>
+        <h2>Which audio and video formats are supported?</h2>
+        <p><strong>13 Audio Formats</strong>: MP3, WAV, M4A, AAC, FLAC, OGG, OPUS, WMA, AIFF, ALAC, CAF, AMR, and M4R.</p>
+        <p><strong>10 Video Formats (Conversion &amp; Audio Extraction)</strong>: MP4, MOV, MKV, AVI, WebM, FLV, WMV, 3GP, M4V, and TS.</p>
+      </section>
+
+      <section>
+        <h2>Where are exported files saved?</h2>
+        <p>Exported files appear under Library → Finished inside the app. Tap Share to save them to Files, Photos, or send them to other apps. M4R ringtones can be installed via the system share sheet or GarageBand.</p>
+      </section>
+
+      <section>
+        <h2>Are my files uploaded to a server?</h2>
+        <p>No. Every conversion, audio extraction, and multitrack edit runs 100% offline on your iPhone or iPad. See our <a href="privacy.html">Privacy Policy</a> for details.</p>
+      </section>
+
+      <section>
+        <h2>Open-Source Notice (LGPL 3.0)</h2>
+        <p>This app dynamically links LGPL 3.0 FFmpeg libraries (no GPL/x264 components) for local media transcoding. View the full license text in Settings → Open Source Licenses inside the app, or email us for build notes and source links.</p>
+      </section>
+
+      <section>
+        <h2>Contact Developer</h2>
+        <p>For troubleshooting or feedback, please email us with your device model and iOS/iPadOS version:</p>
+        <a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>
+      </section>
+    </div>
   </main>
+  <script>
+    (function () {
+      var KEY = "botai_site_lang";
+      var sel = document.getElementById("lang-select");
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) {}
+      var init = (saved === "zh-Hans" || saved === "zh-Hant" || saved === "en-US") ? saved : "zh-Hans";
+      function apply(lang) {
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-lang]").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-lang") === lang);
+        });
+        document.querySelectorAll("[data-nav]").forEach(function (el) {
+          var v = el.getAttribute("data-" + lang.toLowerCase());
+          if (v) el.textContent = v;
+        });
+        sel.value = lang;
+        try { localStorage.setItem(KEY, lang); } catch (e) {}
+      }
+      sel.addEventListener("change", function () { apply(sel.value); });
+      apply(init);
+    })();
+  </script>
 </body>
 </html>
+

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>隐私政策 - 波台</title>
-  <meta name="description" content="波台隐私政策。音频的导入、剪辑、处理和导出都在本机完成，没有账号、广告和开发者服务器。">
+  <title>隐私政策 - 音视频转换-mp3转换助手</title>
+  <meta name="description" content="音视频转换-mp3转换助手（波台）隐私政策。所有音视频导入、转换、剪辑和导出均在本机离线完成，无账号、无广告、无服务器上传。">
   <style>
     :root {
       color-scheme: dark;
@@ -20,122 +20,202 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans CJK TC", "Inter", sans-serif;
       line-height: 1.75;
     }
-    main {
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 48px 22px 72px;
-    }
-    nav {
-      display: flex;
-      gap: 18px;
-      margin-bottom: 28px;
-      font-size: 14px;
+    main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+    nav { display: flex; gap: 18px; font-size: 14px; }
+    .lang-wrap { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+    select.lang-select {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      cursor: pointer;
     }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    h1 {
-      margin: 8px 0 6px;
-      font-size: 34px;
-      font-weight: 650;
-      letter-spacing: 0.01em;
-    }
-    h2 {
-      margin: 0 0 10px;
-      font-size: 18px;
-      font-weight: 650;
-      color: var(--accent);
-    }
+    h1 { margin: 8px 0 6px; font-size: 32px; font-weight: 650; letter-spacing: 0.01em; }
+    h2 { margin: 0 0 10px; font-size: 18px; font-weight: 650; color: var(--accent); }
     .kicker, .meta { margin: 0; color: var(--muted); font-size: 14px; }
-    .en {
-      margin: 18px 0 0;
-      color: var(--muted);
-      font-size: 14px;
-    }
-    section {
-      margin-top: 16px;
-      padding: 18px 18px 8px;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-    }
+    section { margin-top: 16px; padding: 18px 20px 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; }
     p { margin: 0 0 12px; }
-    .mail {
-      display: inline-block;
-      margin-top: 4px;
-      font-size: 18px;
-      font-weight: 650;
-    }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .mail { display: inline-block; margin-top: 4px; font-size: 17px; font-weight: 650; }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
   </style>
 </head>
 <body>
   <main>
-    <nav>
-      <a href="../index.html">首页</a>
-      <a href="support.html">技术支持</a>
-    </nav>
-    <p class="kicker">波台 · 政策版本 1.3</p>
-    <h1>隐私政策</h1>
-    <p class="meta">自 2026年12月21日 起生效。以下正文与应用内《隐私政策》一致。</p>
-    <p class="en">Botai is an on-device audio tool. Import, editing, processing, and export stay on your device. There is no account, no advertising, and no developer server.</p>
+    <div class="topbar">
+      <nav>
+        <a href="../index.html" data-nav data-zh-hans="首页" data-zh-hant="首頁" data-en-us="Home">首页</a>
+        <a href="support.html" data-nav data-zh-hans="技术支持" data-zh-hant="技術支援" data-en-us="Support">技术支持</a>
+      </nav>
+      <div class="lang-wrap">
+        <label for="lang-select">🌐</label>
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="en-US">English</option>
+        </select>
+      </div>
+    </div>
 
-    <section>
-      <h2>一、这份政策说明什么</h2>
-      <p>波台是安装在你这台设备上的音频工具。本政策说明波台处理哪些与你有关的信息、放在哪里、保存多久，以及你可以如何删除或停止。</p>
-      <p>运营者是波台的开发者（下称“我们”）。波台没有账号，没有广告，也没有我们自己的服务器。音频的导入、剪辑、处理和导出都在这台设备上完成。</p>
-      <p>本政策版本 1.3，自 2026年12月21日 起生效。你在同意页点击“同意并继续”之后，本政策才开始适用于你的使用。</p>
-    </section>
+    <div data-lang="zh-Hans" class="active">
+      <p class="kicker">音视频转换-mp3转换助手（波台） · 版本 2.0</p>
+      <h1>隐私政策</h1>
+      <p class="meta">生效与更新日期：2026年12月25日</p>
 
-    <section>
-      <h2>二、处理范围</h2>
-      <p>波台只处理下面列出的信息。姓名、电话号码、身份证件、精确位置、通讯录、照片库全库、广告标识和支付信息都不在处理范围内。</p>
-      <p>1. 你放入的声音和画面中的音轨。来源包括：文件 App 或系统分享打开的音频和视频、你在系统照片选择器里点中的一条视频、你在媒体资料库里点中的歌曲、你按下录音后由麦克风采集的声音。随之保存的有文件名、时长、采样率、声道、波形和剪辑草稿。</p>
-      <p>2. 你导出的成片，以及处理过程中写在临时目录里的中间文件。</p>
-      <p>3. 应用为试用功能在本机合成的样本。样本由程序生成，不包含你的录音。</p>
-      <p>4. 保存在本机的设置：深色模式、波形配色、录音采样率与声道、监听开关和音量、录音时是否保持亮屏、默认导出格式，以及各工具的使用次数。使用次数只用来在首页排列常用工具。</p>
-      <p>5. 你同意的协议版本号。其中没有协议正文以外的身份信息。</p>
-    </section>
+      <section>
+        <h2>一、核心原则</h2>
+        <p>本应用是安装在您 iPhone / iPad 上的纯本地音视频转换与音频剪辑工具。本应用没有账号注册或登录，没有广告，没有应用内购买，没有第三方统计或追踪 SDK，也没有开发者服务器。您的音频、视频、剪辑草稿和导出成片全部在本机离线处理，不会上传到开发者或任何第三方。</p>
+      </section>
 
-    <section>
-      <h2>三、权限在什么时候使用</h2>
-      <p>麦克风：只在你进入录音并开始录制时申请和使用，用来采集声音。监听把输入送到这台设备的扬声器或耳机，供你听自己的录音，声音不向外发送。</p>
-      <p>媒体资料库：只在你选择从音乐库导入时申请。波台读取你点选的、系统允许导出的曲目。系统标记为受保护、拒绝导出的曲目不会被复制。</p>
-      <p>照片：只在你选择从相册导入视频时打开系统照片选择器。波台只读取你点中的那一条视频并抽出音轨，不浏览整个照片库，也不会在启动或进入工作台时索取照片权限。你可以取消选择。文件和录音仍可使用。</p>
-      <p>录音时保持亮屏只改变这台设备的自动休眠，不产生新的个人信息。</p>
-    </section>
+      <section>
+        <h2>二、本地处理的数据范围</h2>
+        <p>我们不收集姓名、手机号、位置、通讯录、照片库全库或广告标识。应用仅在您主动操作时，于设备本地读取以下内容：</p>
+        <ul>
+          <li>您通过“文件”App、系统分享面板、系统照片选择器或媒体资料库主动选中的音频或视频文件。</li>
+          <li>您在主动点击录音后，通过麦克风采集的本地音频。</li>
+          <li>应用在本机自动生成的试用示例音频、剪辑草稿、偏好设置（如深色模式、协议同意状态）及临时转码缓存。</li>
+        </ul>
+      </section>
 
-    <section>
-      <h2>四、存放位置和期限</h2>
-      <p>素材、草稿、波形和成片保存在本应用的文稿目录。处理中的临时文件保存在系统临时目录。设置和同意记录保存在本机偏好里。这些内容不上传到我们的服务器。</p>
-      <p>文件会留到你删除它们，或你删除波台。设置里的存储页可以清理临时音频文件，该操作不删除素材、草稿和成片。卸载应用会一并删除文稿目录中的内容，且不能从我们这里恢复，因为我们没有副本。</p>
-    </section>
+      <section>
+        <h2>三、系统权限说明</h2>
+        <p>应用启动时不会批量索取系统权限，所有权限仅在您触发对应功能时按需申请：</p>
+        <ul>
+          <li><strong>麦克风权限</strong>：仅在您主动录音时申请。</li>
+          <li><strong>相册导入</strong>：使用系统照片选择器（PHPicker），仅读取您手动勾选的单个视频文件，不申请照片库全部访问权限。</li>
+          <li><strong>媒体资料库权限</strong>：仅在您选择从本机音乐库导入非受保护歌曲时申请。</li>
+        </ul>
+      </section>
 
-    <section>
-      <h2>五、共享</h2>
-      <p>我们不向第三方提供、出售或委托处理你的音频和设置，应用内也没有第三方统计或广告组件。</p>
-      <p>只有你本人发起时，内容才会离开波台：你用系统分享把成片交给其他应用、隔空投送或文件 App；你把铃声文件通过分享面板自行安装。分享之后的传输由你选择的应用和 Apple 的系统服务负责。</p>
-      <p>法律法规要求提供时，我们只能在自己实际持有的范围内配合。由于音频存在你的设备上，我们通常并不持有你的文件。</p>
-    </section>
+      <section>
+        <h2>四、数据存储与删除</h2>
+        <p>所有素材、草稿和导出成片仅保存在您的本机设备中。您随时可在应用内的素材/草稿/成片页面删除单个文件，或直接卸载应用以清除全部本地数据。卸载后开发者没有任何云端副本可供恢复。</p>
+      </section>
 
-    <section>
-      <h2>六、你的权利</h2>
-      <p>你可以在资料和成片中删除素材、草稿和成片，在存储页清理临时文件，在系统设置中关闭麦克风或媒体资料库权限。关闭某项权限后，对应功能停止，其余本机功能仍可使用。</p>
-      <p>你可以在设置中撤回对本政策和《用户协议》的同意。撤回后应用回到同意页，在你再次同意之前不再继续处理。已经保存在设备上的文件不会因此被上传，也不会被自动删除；你仍可在再次同意后自行删除，或直接卸载应用。</p>
-    </section>
+      <section>
+        <h2>五、联系我们</h2>
+        <p>如对本隐私政策或本地数据处理有任何疑问，请通过邮件联系开发者：</p>
+        <a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>
+      </section>
+    </div>
 
-    <section>
-      <h2>七、未成年人</h2>
-      <p>波台面向能够自行同意本政策的用户。不满十四周岁的未成年人请不要使用。监护人如果发现未成年人在未经同意的情况下放入了内容，请删除应用。卸载会清除保存在本机的文件。</p>
-    </section>
+    <div data-lang="zh-Hant">
+      <p class="kicker">影音轉換-MP3轉換助手（波台） · 版本 2.0</p>
+      <h1>隱私權政策</h1>
+      <p class="meta">生效與更新日期：2026年12月25日</p>
 
-    <section>
-      <h2>八、政策更新与联系</h2>
-      <p>处理目的、信息种类或你的权利发生变化时，我们会更新版本号，并在你下次打开时再次请你阅读和同意。未同意新版本之前，应用停留在同意页。</p>
-      <p>本应用不设单独的客服账号。你可以通过 App Store 上波台的开发者页面与我们联系，也可以写信到下面的邮箱。使用上的问题见 <a href="support.html">技术支持</a>。</p>
-      <p><a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a></p>
-    </section>
+      <section>
+        <h2>一、核心原則</h2>
+        <p>本應用是安裝於您 iPhone / iPad 的純本機影音轉換與音訊剪輯工具。本應用無帳號註冊或登入、無廣告、無應用程式內購買、無第三方分析或追蹤 SDK，亦無開發者伺服器。您的音訊、影片、剪輯草稿與匯出成品皆在本機離線處理，絕不上傳至開發者或任何第三方。</p>
+      </section>
+
+      <section>
+        <h2>二、本機處理的資料範圍</h2>
+        <p>我們不收集姓名、電話、位置、聯絡人、完整照片圖庫或廣告識別碼。應用僅在您主動操作時於本機讀取：</p>
+        <ul>
+          <li>您透過「檔案」App、系統分享面板、系統照片選擇器或媒體資料庫主動選取的音訊或影片檔。</li>
+          <li>您主動點擊錄音後由麥克風錄製的本機音訊。</li>
+          <li>本機內建試用範例音訊、剪輯草稿、偏好設定與暫存轉碼檔案。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>三、系統權限說明</h2>
+        <p>應用啟動時不主動索取權限，各項權限僅在您使用對應功能時按需請求：</p>
+        <ul>
+          <li><strong>麥克風權限</strong>：僅於您開始錄音時請求。</li>
+          <li><strong>相簿匯入</strong>：採用系統照片選擇器（PHPicker），僅讀取您點選的單支影片，不請求完整照片圖庫權限。</li>
+          <li><strong>媒體資料庫權限</strong>：僅於您從本機音樂庫匯入未受保護曲目時請求。</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>四、資料儲存與刪除</h2>
+        <p>所有素材、草稿與成品僅保存在您的裝置中。您可隨時於應用內刪除檔案，或解除安裝應用以清除全部本機資料。解除安裝後開發者無任何雲端備份可復原。</p>
+      </section>
+
+      <section>
+        <h2>五、聯絡我們</h2>
+        <p>若對本隱私權政策有任何疑問，請來信聯絡開發者：</p>
+        <a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>
+      </section>
+    </div>
+
+    <div data-lang="en-US">
+      <p class="kicker">Audio &amp; Video Converter - MP3 (Botai) · Version 2.0</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective &amp; Updated: December 25, 2026</p>
+
+      <section>
+        <h2>1. Core Principle</h2>
+        <p>This app is a fully on-device audio/video converter and multitrack audio editor for iPhone and iPad. There is no account, no login, no advertising, no in-app purchases, no third-party analytics or tracking SDKs, and no developer server. All media import, transcoding, editing, and export happen offline on your device.</p>
+      </section>
+
+      <section>
+        <h2>2. On-Device Data Scope</h2>
+        <p>We do not collect your name, phone number, location, contacts, full photo library, or advertising identifiers. The app only accesses local files you explicitly choose:</p>
+        <ul>
+          <li>Audio or video files you pick via Files, the system share sheet, the system photo picker, or your local Music library.</li>
+          <li>Audio recorded through your microphone when you explicitly start a recording.</li>
+          <li>Built-in sample audio, editing drafts, local preferences, and temporary transcoding cache stored only on your device.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. System Permissions</h2>
+        <p>Permissions are never requested at launch and are asked strictly when needed:</p>
+        <ul>
+          <li><strong>Microphone</strong>: Requested only when you start recording.</li>
+          <li><strong>Photo Picker</strong>: Uses the system PHPicker to read only the specific video you tap, without requesting full photo library access.</li>
+          <li><strong>Media Library</strong>: Requested only when you choose to import an unprotected local song.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Storage &amp; Deletion</h2>
+        <p>All files remain exclusively on your device. You can delete individual items inside the app at any time or uninstall the app to remove all local data. Because nothing is uploaded, the developer cannot recover deleted files.</p>
+      </section>
+
+      <section>
+        <h2>5. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please contact the developer:</p>
+        <a class="mail" href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>
+      </section>
+    </div>
   </main>
+  <script>
+    (function () {
+      var KEY = "botai_site_lang";
+      var sel = document.getElementById("lang-select");
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) {}
+      var init = (saved === "zh-Hans" || saved === "zh-Hant" || saved === "en-US") ? saved : "zh-Hans";
+      function apply(lang) {
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-lang]").forEach(function (el) {
+          el.classList.toggle("active", el.getAttribute("data-lang") === lang);
+        });
+        document.querySelectorAll("[data-nav]").forEach(function (el) {
+          var v = el.getAttribute("data-" + lang.toLowerCase());
+          if (v) el.textContent = v;
+        });
+        sel.value = lang;
+        try { localStorage.setItem(KEY, lang); } catch (e) {}
+      }
+      sel.addEventListener("change", function () { apply(sel.value); });
+      apply(init);
+    })();
+  </script>
 </body>
 </html>
+

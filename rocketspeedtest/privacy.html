@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 - 小火箭-网络测速与诊断</title>
+  <style>:root { --bg: #0b1220; --card: #121c2e; --border: rgba(148,163,184,0.16); --text: #e2e8f0; --muted: #94a3b8; --accent: #38bdf8; --accent-soft: rgba(56,189,248,0.12); }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "PingFang TC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 28px; }
+.brand { font-size: 15px; font-weight: 600; color: var(--accent); letter-spacing: 0.2px; }
+.lang-select { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 7px 12px; font-size: 14px; cursor: pointer; }
+h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.3; color: #f8fafc; }
+.meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 18px; }
+h2 { margin: 0 0 10px; font-size: 18px; color: #f1f5f9; }
+p { margin: 0 0 10px; color: var(--text); }
+p:last-child { margin-bottom: 0; }
+ul { margin: 6px 0 0; padding-left: 20px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.badge { display: inline-block; background: var(--accent-soft); color: var(--accent); border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; margin-bottom: 10px; }
+footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+[data-lang] { display: none; }
+[data-lang].active { display: block; }</style>
+</head>
+<body data-title-zh-Hans="隐私政策 - 小火箭-网络测速与诊断" data-title-zh-Hant="隱私權政策 - 小火箭-網路測速與診斷">
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <span data-lang="zh-Hans">小火箭-网络测速与诊断</span>
+        <span data-lang="zh-Hant">小火箭-網路測速與診斷</span>
+      </div>
+      <select id="langSelect" class="lang-select" aria-label="Language">
+        <option value="zh-Hans">简体中文</option>
+        <option value="zh-Hant">繁體中文</option>
+      </select>
+    </header>
+    <main data-lang="zh-Hans">
+      <div class="badge">隐私政策</div>
+      <h1>隐私政策</h1>
+      <div class="meta">适用应用：小火箭-网络测速与诊断（iOS / iPadOS，版本 6.2.0） · 更新日期：2026 年 12 月 26 日</div>
+      <div class="card">
+        <h2>1. 核心原则</h2>
+        <p>我们重视您的隐私。「小火箭-网络测速与诊断」无需注册或登录账号即可使用，不包含第三方广告 SDK，也不接入第三方行为统计或跨应用追踪 SDK。</p>
+      </div>
+      <div class="card">
+        <h2>2. 本地数据存储</h2>
+        <p>应用仅在您的设备本地保存以下必要信息，不会自动上传至开发者服务器：</p>
+        <ul>
+          <li><strong>测速历史记录</strong>：使用 Apple SwiftData 保存在本机，包括测试时间、下载/上传速率、延迟、抖动、丢包率及连接类型（Wi-Fi / 蜂窝网络），您可随时在「测速历史」中清空。</li>
+          <li><strong>应用偏好设置</strong>：使用系统 <code>UserDefaults</code> 保存速率单位（Mbps / MB/s）与默认测速节点选择。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>3. 网络探测与系统权限</h2>
+        <ul>
+          <li><strong>网络测速、Ping、Wi-Fi 信号干扰图、DNS 与端口检测</strong>：应用在您主动发起测试时，仅向您选定的测速节点、公共 DoH 解析接口或您自行输入的目标主机发起实时 HTTP / TCP 探测，用于计算速率、延迟、抖动、连通性与解析结果。</li>
+          <li><strong>Wi-Fi 信号干扰图边界</strong>：本功能通过持续网络探测评估连接延迟、波动与稳定性，不读取系统底层 Wi-Fi dBm 强度，不扫描周边无线接入点或邻居网络，也不请求定位权限。</li>
+          <li><strong>本地网络权限（NSLocalNetworkUsageDescription）</strong>：仅当您主动使用 Pro 工具箱中的「局域网设备扫描」时，系统才会请求本地网络权限，用于通过 Bonjour 与本地探测发现同一局域网内的在线设备与服务。扫描结果仅在当前界面展示，不会上传至外部服务器。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>4. 订阅与支付信息</h2>
+        <p>本应用提供自动续费订阅（小火箭 Pro），全部支付与订阅状态核验均通过 Apple App Store（StoreKit 2）完成。开发者不会收集或存储您的银行卡号、Apple ID 密码或其他支付敏感信息。</p>
+      </div>
+      <div class="card">
+        <h2>5. 隐私保护与联系我们</h2>
+        <p>本应用面向普通网络诊断用户，不主动收集儿童个人信息。如对本隐私政策有任何疑问或建议，请通过邮箱联系我们：<a href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>。</p>
+      </div>
+      <footer>
+        <div>© 2026 Luo Shunchang</div>
+        <div class="footer-links">
+          <a href="support.html">技术支持</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用条款（Apple EULA）</a>
+        </div>
+      </footer>
+    </main>
+    <main data-lang="zh-Hant">
+      <div class="badge">隱私權政策</div>
+      <h1>隱私權政策</h1>
+      <div class="meta">適用應用程式：小火箭-網路測速與診斷（iOS / iPadOS，版本 6.2.0） · 更新日期：2026 年 12 月 26 日</div>
+      <div class="card">
+        <h2>1. 核心原則</h2>
+        <p>我們重視您的隱私。「小火箭-網路測速與診斷」無需註冊或登入帳號即可使用，不包含第三方廣告 SDK，亦不串接第三方行為統計或跨應用程式追蹤 SDK。</p>
+      </div>
+      <div class="card">
+        <h2>2. 本機資料儲存</h2>
+        <p>應用程式僅在您的裝置本機儲存以下必要資訊，不會自動上傳至開發者伺服器：</p>
+        <ul>
+          <li><strong>測速歷史紀錄</strong>：使用 Apple SwiftData 儲存於本機，包括測試時間、下載/上傳速率、延遲、抖動、封包遺失率及連線類型（Wi-Fi / 行動網路），您可隨時於「測速歷史」中清空。</li>
+          <li><strong>應用程式偏好設定</strong>：使用系統 <code>UserDefaults</code> 儲存速率單位（Mbps / MB/s）與預設測速節點選擇。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>3. 網路探測與系統權限</h2>
+        <ul>
+          <li><strong>網路測速、Ping、Wi-Fi 訊號干擾圖、DNS 與連接埠檢測</strong>：應用程式在您主動發起測試時，僅向您選定的測速節點、公共 DoH 解析介面或您自行輸入的目標主機發起即時 HTTP / TCP 探測，用於計算速率、延遲、抖動、連線狀態與解析結果。</li>
+          <li><strong>Wi-Fi 訊號干擾圖邊界</strong>：本功能透過持續網路探測評估連線延遲、波動與穩定性，不讀取系統底層 Wi-Fi dBm 強度，不掃描周邊無線基地台或鄰居網路，亦不請求定位權限。</li>
+          <li><strong>區域網路權限（NSLocalNetworkUsageDescription）</strong>：僅當您主動使用 Pro 工具箱中的「區網裝置掃描」時，系統才會請求區域網路權限，用於透過 Bonjour 與本機探測發現同一區域網路內的線上裝置與服務。掃描結果僅於目前畫面顯示，不會上傳至外部伺服器。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>4. 訂閱與付款資訊</h2>
+        <p>本應用程式提供自動續訂訂閱（小火箭 Pro），全部付款與訂閱狀態核驗皆透過 Apple App Store（StoreKit 2）完成。開發者不會收集或儲存您的信用卡號、Apple ID 密碼或其他敏感付款資訊。</p>
+      </div>
+      <div class="card">
+        <h2>5. 隱私保護與聯絡我們</h2>
+        <p>本應用程式面向一般網路診斷使用者，不主動收集兒童個人資料。若對本隱私權政策有任何疑問或建議，請透過電子郵件聯絡我們：<a href="mailto:luopshunchang2020@126.com">luopshunchang2020@126.com</a>。</p>
+      </div>
+      <footer>
+        <div>© 2026 Luo Shunchang</div>
+        <div class="footer-links">
+          <a href="support.html">技術支援</a>
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用條款（Apple EULA）</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+  <script>(function(){
+  var K="rocketspeedtest_doc_lang", sel=document.getElementById("langSelect");
+  function def(){
+    var s=null; try{s=localStorage.getItem(K);}catch(e){}
+    if(s==="zh-Hans"||s==="zh-Hant") return s;
+    var n=(navigator.language||"").toLowerCase();
+    return (n.indexOf("tw")!==-1||n.indexOf("hk")!==-1||n.indexOf("hant")!==-1)?"zh-Hant":"zh-Hans";
+  }
+  function apply(l){
+    document.documentElement.lang=l; sel.value=l;
+    var bs=document.querySelectorAll("[data-lang]");
+    for(var i=0;i<bs.length;i++) bs[i].classList.toggle("active", bs[i].getAttribute("data-lang")===l);
+    var t=document.body.getAttribute("data-title-"+l); if(t) document.title=t;
+    try{localStorage.setItem(K,l);}catch(e){}
+  }
+  sel.addEventListener("change", function(){apply(sel.value);});
+  apply(def());
+})();</script>
+</body>
+</html>
